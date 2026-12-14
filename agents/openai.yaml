@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研论文写作"
+  short_description: "比较科学主线与稿件版本，规划图文，分级修改中英文论文并核查论证"
+  default_prompt: "请用 $scientific-paper-writing 比较这些研究结果可以支持的论文主线，推荐一条，并规划每节和每张图要回答的问题。"
